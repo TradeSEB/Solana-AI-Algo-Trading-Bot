@@ -1,0 +1,54 @@
+{
+  "watchlist": [
+    {
+      "symbol": "SOL",
+      "mint": "So11111111111111111111111111111111111111112",
+      "decimals": 9
+    },
+    {
+      "symbol": "JUP",
+      "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+      "decimals": 6
+    },
+    {
+      "symbol": "RAY",
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "decimals": 6
+    },
+    {
+      "symbol": "BONK",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "decimals": 5
+    }
+  ],
+  "strategies": {
+    "trend": {
+      "fastEma": 12,
+      "slowEma": 26,
+      "rsiPeriod": 14,
+      "rsiMin": 45,
+      "rsiMax": 70
+    },
+    "meanReversion": {
+      "bbPeriod": 20,
+      "bbStd": 2,
+      "rsiPeriod": 14,
+      "rsiOversold": 30,
+      "rsiOverbought": 70
+    },
+    "breakout": {
+      "lookback": 20,
+      "atrPeriod": 14,
+      "atrMultiplier": 1.2,
+      "volumeMultiplier": 1.4
+    },
+    "aiHybrid": {
+      "weights": {
+        "trend": 0.35,
+        "meanReversion": 0.2,
+        "breakout": 0.25,
+        "ai": 0.2
+      }
+    }
+  }
+}

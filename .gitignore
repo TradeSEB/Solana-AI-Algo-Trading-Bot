@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build
+dist/
+build/
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+id.json
+wallet.json
+keypair.json
+secrets/
+
+# Runtime data
+data/state/
+data/logs/
+data/cache/
+logs/
+*.log
+*.sqlite
+*.db
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Docker
+.docker/
+
+# Misc
+tmp/
+temp/
+.cache/
